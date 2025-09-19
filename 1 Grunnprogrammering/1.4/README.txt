@@ -1,0 +1,1 @@
+Prompt: Hvordan bytte plass på to elementer i en liste i python?

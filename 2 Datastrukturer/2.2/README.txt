@@ -1,0 +1,2 @@
+Prompt: Hvilken funksjon brueks til å legge på elementer i en liste?
+Prompt: Jeg står fast. Hvordan kan jeg gjøre om en liste med navn og alder til en liste med dictionaries i Python? Ta meg stegvis igjennom og kom med hint, jeg vil løse den selv.

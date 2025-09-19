@@ -1,0 +1,1 @@
+Prompt: Jeg står fast, hvordan kan jeg løse denne oppgaven basert på liste i 2.4, men basere oppgaven på 2.2? Ta meg stegvis igjennom med hint, jeg ønsker å løse denne selv.
